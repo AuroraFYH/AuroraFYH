@@ -20,7 +20,7 @@
 | :--- | :--- |
 | [wit_radar](https://github.com/AuroraFYH/wit_radar) | 26 赛季雷达反制功能 |
 | [Grow_base](https://github.com/AuroraFYH/Grow_base) | 自生长知识库系统 |
-| [Fei](https://github.com/AuroraFYH/Fei) | 个人知识库 |
+| [rgb-thermal-stereo-calib](https://github.com/AuroraFYH/rgb-thermal-stereo-calib) | 深度相机和热成像模组的取流以及双相机外参标定 |
 | [wit_vision](https://github.com/AuroraFYH/wit_vision) | 26赛季完成形态视觉代码 |
 
 <p align="center">
